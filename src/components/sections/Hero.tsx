@@ -10,7 +10,7 @@ export function Hero() {
         <HeroScene />
       </div>
       <div className="container hero__content">
-        <p className="eyebrow hero__eyebrow">Kfz-Sachverständige in Norddeutschland</p>
+        <p className="eyebrow hero__eyebrow">Gutachten vom Kfz-Meister in Norddeutschland</p>
         <h1 id="hero-title" className="hero__title">
           Unfall?
           <span className="hero__title-accent">Wir kümmern uns.</span>

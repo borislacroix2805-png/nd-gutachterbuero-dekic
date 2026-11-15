@@ -1,14 +1,17 @@
 import { CircleCheck } from 'lucide-react'
 import { LogoMark } from '../Logo'
 import portrait from '../../assets/images/sachverstaendiger.webp'
+import { company } from '../../content/site'
 import './sections.css'
 
 /*
  * Inhaltlicher Hinweis: Die Vorlage nennt „Zertifizierte KFZ-Sachverständige“ und
  * „Anerkannt bei Versicherungen“. Solche Aussagen dürfen erst nach Nachweis durch den
  * Inhaber verwendet werden – bis dahin neutrale, zutreffende Formulierungen.
+ * „Gutachten vom Kfz-Meister“: vom Auftraggeber bestätigt (2026-11-15).
  */
 const whyPoints = [
+  'Gutachten vom Kfz-Meister',
   'Unabhängige Kfz-Sachverständige',
   'Schnelle Terminvergabe',
   'Digitale Schadenaufnahme',
@@ -31,9 +34,9 @@ export function WhyDekic() {
       </div>
       <div className="why__body">
         <LogoMark className="why__watermark" light />
-        <p className="eyebrow eyebrow--both">Gutachterbüro Dekic</p>
+        <p className="eyebrow eyebrow--both">{company.name}</p>
         <h2 id="why-title" className="h2 why__title">
-          Warum <span className="accent">Dekic?</span>
+          Warum <span className="accent">wir?</span>
         </h2>
         <ul className="why__list">
           {whyPoints.map((p) => (

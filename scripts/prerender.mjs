@@ -28,7 +28,7 @@ function page(meta, html, { noindex = preview } = {}) {
     url && !noindex ? `<link rel="canonical" href="${url}" />` : '',
     '<meta property="og:type" content="website" />',
     '<meta property="og:locale" content="de_DE" />',
-    '<meta property="og:site_name" content="Gutachterbüro Dekic" />',
+    '<meta property="og:site_name" content="ND KFZ Gutachterbüro" />',
     `<meta property="og:title" content="${esc(meta.title)}" />`,
     `<meta property="og:description" content="${esc(meta.description)}" />`,
     url ? `<meta property="og:url" content="${url}" />` : '',

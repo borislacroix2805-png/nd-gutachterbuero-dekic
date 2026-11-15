@@ -11,7 +11,7 @@ const pw = await import(process.env.PW_CORE ?? 'playwright-core')
 const out = fileURLToPath(new URL('../../test-results/', import.meta.url))
 await mkdir(out, { recursive: true })
 
-const paths = ['/', '/unfallgutachten', '/schadengutachten', '/ablauf', '/ueber-uns', '/wissen', '/kontakt', '/schaden-melden', '/datenschutz', '/impressum']
+const paths = ['/', '/unfallgutachten', '/schadengutachten', '/wertgutachten', '/ablauf', '/ueber-uns', '/wissen', '/kontakt', '/schaden-melden', '/datenschutz', '/impressum']
 const viewports = {
   desktop: { width: 1512, height: 950 },
   ipad: { width: 1024, height: 1366, isMobile: true, hasTouch: true },
@@ -54,7 +54,7 @@ for (const [vpName, vp] of Object.entries(viewports)) {
       const res = await page.goto(base + path, { waitUntil: 'networkidle' })
       assert.equal(res.status(), 200)
       assert.equal(await page.locator('h1').count(), 1, 'genau eine h1')
-      assert.ok((await page.title()).includes('Dekic'), 'Titel')
+      assert.ok((await page.title()).includes('ND KFZ Gutachterbüro'), 'Titel')
       assert.ok(await page.locator('meta[name="description"]').getAttribute('content'), 'Description')
       assert.equal(await page.locator('html').getAttribute('lang'), 'de')
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
@@ -297,7 +297,7 @@ for (const [vpName, vp] of Object.entries(viewports)) {
       await page.getByRole('button', { name: 'Leistungen' }).click()
       await page.locator('#nav-services').getByRole('link', { name: /Schadengutachten/ }).click()
       await page.waitForURL('**/schadengutachten')
-      await waitFor(page, (t) => document.title === t, 'Schadengutachten für Kasko-, Hagel- und Parkschäden | Gutachterbüro Dekic')
+      await waitFor(page, (t) => document.title === t, 'Schadengutachten für Kasko-, Hagel- und Parkschäden | ND KFZ Gutachterbüro')
     })
   }
 

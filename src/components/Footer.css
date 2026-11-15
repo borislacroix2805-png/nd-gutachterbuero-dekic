@@ -30,6 +30,10 @@
   max-width: 380px;
 }
 
+.site-footer__logo {
+  width: clamp(240px, 70vw, 300px);
+}
+
 @media (min-width: 960px) {
   .site-footer__grid {
     grid-template-columns: 1.6fr 1fr 1fr 1fr;

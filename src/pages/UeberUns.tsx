@@ -35,7 +35,7 @@ export default function UeberUns() {
         eyebrow="Über uns"
         title={
           <>
-            Gutachterbüro Dekic – <span className="accent">Ihr Partner nach dem Unfall.</span>
+            ND KFZ Gutachterbüro – <span className="accent">Ihr Partner nach dem Unfall.</span>
           </>
         }
         lead="Ein Unfall ist ärgerlich genug. Wir sorgen dafür, dass Ihr Schaden vollständig, neutral und schnell dokumentiert wird – und Sie wissen, wie es weitergeht."

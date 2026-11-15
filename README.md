@@ -1,6 +1,6 @@
-# Gutachterbüro Dekic – Website
+# ND KFZ Gutachterbüro – Website
 
-Website des **Gutachterbüros Dekic** (Kfz-Sachverständige in Norddeutschland).
+Website des **ND KFZ Gutachterbüros** (Gutachten vom Kfz-Meister, Norddeutschland).
 React 19 · TypeScript · Vite · GSAP · statisches Prerendering · vorbereitet für Cloudflare Pages.
 
 > **Status:** Entwicklungsstand, **nicht veröffentlicht**. Vor dem Go-live müssen die
@@ -13,6 +13,7 @@ React 19 · TypeScript · Vite · GSAP · statisches Prerendering · vorbereitet
 | `/` | Startseite: Hero mit Kamera-Animation, Vorteile, Warum Dekic, 3 Schritte, digitale Schadenmeldung, Leistungen, Einsatzgebiet, Kontakt |
 | `/unfallgutachten` | Unfallgutachten (Haftpflichtschaden) inkl. FAQ |
 | `/schadengutachten` | Schadengutachten (Kasko, Hagel, Wild, Parkschaden) inkl. FAQ |
+| `/wertgutachten` | Wertgutachten (Kauf/Verkauf, Versicherung, Erbschaft; Oldtimer) inkl. FAQ |
 | `/ablauf` | Ablauf der Begutachtung, Checkliste, FAQ |
 | `/ueber-uns` | Haltung/Werte, Einsatzgebiet |
 | `/wissen` | Ratgeber (Verhalten nach dem Unfall, Kostenvoranschlag, Wertminderung, Totalschaden …) |
@@ -114,8 +115,9 @@ HSTS, `X-Frame-Options: DENY`, `nosniff`, Referrer-Policy, Permissions-Policy, C
 
 ## Offene Punkte vor der Veröffentlichung
 
-- **Unternehmensangaben bestätigen:** Telefonnummer 0157 5362 8154 (vom Auftraggeber genannt), Anschrift, E-Mail, Rechtsform,
-  Inhaber, ggf. USt-IdNr. und berufsrechtliche Angaben → `src/content/site.ts`, dann `verified: true`.
+- **Unternehmensangaben:** Name, Inhaber, Anschrift, Telefon und E-Mail (info@nd-kfz-gutachten.de) sind vom
+  Auftraggeber bestätigt (2026-11-15). Noch offen: Rechtsform, ggf. USt-IdNr., berufsrechtliche Angaben,
+  Verantwortlicher nach § 18 Abs. 2 MStV → `src/content/site.ts` bzw. `src/pages/Legal.tsx`, dann `verified: true`.
 - **Impressum und Datenschutzerklärung** vervollständigen und rechtlich prüfen lassen.
 - **Aussagen verifizieren:** „Zertifizierte Kfz-Sachverständige“ und „Anerkannt bei Versicherungen“
   (Vorlage) wurden bis zum Nachweis neutral formuliert; ebenso prüfen: „Begutachtung … in unserer

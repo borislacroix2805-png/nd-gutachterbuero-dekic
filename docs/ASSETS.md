@@ -100,3 +100,11 @@ braucht geklärte Nutzungsrechte und muss visuell abgenommen werden – nur nach
 
 Alle Bilder nur mit nachgewiesenen Nutzungsrechten (Fotograf/Bildagentur/KI-Lizenzbedingungen) –
 das Repository ist öffentlich.
+
+## Logo
+
+- Original: `docs/brand/ND_Logo_original.png` (1280 × 460, Dropbox `projekte/ND KFZ Sachverständige/ND_Logo.PNG`).
+- Web-Fassung: `src/assets/brand/nd-logo.png` (1128 × 334) – Motiv unverändert, auf das Motiv zugeschnitten,
+  deckender Hintergrund `#06252e` rechnerisch freigestellt (transparent, Kantenglättung erhalten).
+- Verwendet in Kopfzeile, Mobilmenü und Fußzeile (`src/components/Logo.tsx`); Breite per CSS, Höhe folgt dem
+  Seitenverhältnis. Die ND-Bildmarke als Wasserzeichen (`LogoMark`, SVG) bleibt unverändert.

@@ -1,5 +1,6 @@
+import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, Camera, CarFront, FileSearch, Images, Phone, ScanLine, ShieldAlert } from 'lucide-react'
+import { ArrowRight, BadgeEuro, Camera, CarFront, FileSearch, Images, Phone, ScanLine, ShieldAlert } from 'lucide-react'
 import { company, damageReportEnabled, serviceArea } from '../../content/site'
 import './sections.css'
 
@@ -73,6 +74,12 @@ const services = [
     icon: ScanLine,
     title: 'Schadengutachten',
     text: 'Für Kasko-, Hagel-, Wild-, Vandalismus- und Parkschäden: neutrale Feststellung von Schadenumfang und Reparaturweg.',
+  },
+  {
+    to: '/wertgutachten',
+    icon: BadgeEuro,
+    title: 'Wertgutachten',
+    text: 'Für Kauf, Verkauf, Versicherung oder Erbschaft: belastbare Ermittlung von Markt- und Wiederbeschaffungswert – auch für Oldtimer und Liebhaberfahrzeuge.',
   },
   {
     to: '/schaden-melden',
@@ -167,13 +174,17 @@ export function ServiceArea() {
 }
 
 /* ── Abschluss-CTA (auf allen Seiten) ────────────────────────────────────── */
-export function ContactCta() {
+export function ContactCta({ title }: { title?: ReactNode } = {}) {
   return (
     <section className="cta" aria-labelledby="cta-title">
       <div className="container cta__inner">
         <div>
           <h2 id="cta-title" className="cta__title">
-            Unfall gehabt? <span className="accent">Wir sind für Sie da.</span>
+            {title ?? (
+              <>
+                Unfall gehabt? <span className="accent">Wir sind für Sie da.</span>
+              </>
+            )}
           </h2>
           <p className="cta__text">Rufen Sie uns an – wir besprechen die nächsten Schritte und vereinbaren einen Termin.</p>
         </div>

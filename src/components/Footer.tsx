@@ -12,8 +12,8 @@ export function Footer() {
       <div className="site-footer__glow" aria-hidden="true" />
       <div className="container site-footer__grid">
         <div className="site-footer__brand">
-          <Logo />
-          <p>Kfz-Sachverständige in {serviceArea.headline}. Unabhängig, digital und persönlich erreichbar.</p>
+          <Logo className="site-footer__logo" />
+          <p>Gutachten vom Kfz-Meister in {serviceArea.headline}. Unabhängig, digital und persönlich erreichbar.</p>
           <a className="site-footer__phone" href={company.phoneHref}>
             <Phone aria-hidden="true" /> {company.phoneDisplay}
           </a>
@@ -23,6 +23,7 @@ export function Footer() {
           <ul>
             <li><Link to="/unfallgutachten">Unfallgutachten</Link></li>
             <li><Link to="/schadengutachten">Schadengutachten</Link></li>
+            <li><Link to="/wertgutachten">Wertgutachten</Link></li>
             <li><Link to="/schaden-melden">Schaden melden</Link></li>
           </ul>
         </nav>

@@ -6,6 +6,7 @@ import { findRoute } from './routes'
 import Home from './pages/Home'
 import Unfallgutachten from './pages/Unfallgutachten'
 import Schadengutachten from './pages/Schadengutachten'
+import Wertgutachten from './pages/Wertgutachten'
 import Ablauf from './pages/Ablauf'
 import UeberUns from './pages/UeberUns'
 import Wissen from './pages/Wissen'
@@ -47,6 +48,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route caseSensitive path="/unfallgutachten" element={<Unfallgutachten />} />
           <Route caseSensitive path="/schadengutachten" element={<Schadengutachten />} />
+          <Route caseSensitive path="/wertgutachten" element={<Wertgutachten />} />
           <Route caseSensitive path="/ablauf" element={<Ablauf />} />
           <Route caseSensitive path="/ueber-uns" element={<UeberUns />} />
           <Route caseSensitive path="/wissen" element={<Wissen />} />

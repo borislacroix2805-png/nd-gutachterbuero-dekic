@@ -40,7 +40,7 @@
   --radius-lg: 20px;
   --container: 1240px;
   --gutter: clamp(20px, 4vw, 56px);
-  --header-h: 76px;
+  --header-h: 84px; /* Platz für das Originallogo inkl. Schriftzug */
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --shadow-glow: 0 0 0 1px rgb(182 247 251 / 0.4), 0 10px 30px -10px rgb(95 230 238 / 0.55);

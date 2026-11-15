@@ -6,6 +6,9 @@ import './pages.css'
 const Fill = ({ value }: { value: string | null }) =>
   value ? <>{value}</> : <mark className="todo">[vom Inhaber zu ergänzen]</mark>
 
+const Email = () =>
+  company.email ? <a href={`mailto:${company.email}`}>{company.email}</a> : <Fill value={null} />
+
 function LegalPage({ eyebrow, title, children }: { eyebrow: string; title: string; children: ReactNode }) {
   return (
     <>
@@ -34,17 +37,20 @@ export function Impressum() {
       <p>
         {company.name}
         <br />
-        <Fill value={company.legalName} />
+        Inhaber: {company.owner}, {company.qualification}
         <br />
         <Fill value={company.street} />
         <br />
         <Fill value={company.city} />
       </p>
+      <p>
+        Rechtsform: <Fill value={company.legalName} />
+      </p>
       <h2>Kontakt</h2>
       <p>
         Telefon: <a href={company.phoneHref}>{company.phoneDisplay}</a>
         <br />
-        E-Mail: <Fill value={company.email} />
+        E-Mail: <Email />
       </p>
       <h2>Umsatzsteuer-ID</h2>
       <p>
@@ -52,8 +58,9 @@ export function Impressum() {
       </p>
       <h2>Berufsbezeichnung und berufsrechtliche Angaben</h2>
       <p>
-        Nur anzugeben, falls zutreffend (z. B. öffentliche Bestellung und Vereidigung, zuständige Kammer):{' '}
-        <Fill value={null} />
+        Berufsbezeichnung: {company.qualification}
+        <br />
+        Staat der Verleihung, zuständige Handwerkskammer und genaue Bezeichnung des Meistertitels: <Fill value={null} />
       </p>
       <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p>
@@ -73,9 +80,11 @@ export function Datenschutz() {
     <LegalPage eyebrow="Rechtliches" title="Datenschutzerklärung">
       <h2>1. Verantwortlicher</h2>
       <p>
-        {company.name}, <Fill value={company.street} />, <Fill value={company.city} />
+        {company.name}, Inhaber {company.owner}
         <br />
-        Telefon: {company.phoneDisplay}, E-Mail: <Fill value={company.email} />
+        <Fill value={company.street} />, <Fill value={company.city} />
+        <br />
+        Telefon: <a href={company.phoneHref}>{company.phoneDisplay}</a>, E-Mail: <Email />
       </p>
 
       <h2>2. Hosting und Server-Logfiles</h2>

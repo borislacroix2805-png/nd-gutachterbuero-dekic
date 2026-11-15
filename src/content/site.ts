@@ -1,17 +1,22 @@
 /**
  * Zentrale Unternehmensangaben.
- * ACHTUNG: Telefonnummer vom Auftraggeber (2026-11-06), übrige Angaben aus der Designvorlage; alle Angaben sind
- * vor produktiver Nutzung vom Inhaber zu verifizieren (siehe README → „Offene Punkte“).
- * Leere Felder (null) werden auf der Website nicht angezeigt.
+ * Bestätigt vom Auftraggeber (2026-11-15): Name, Inhaber, Qualifikation (Kfz-Meister), Anschrift, Telefon, E-Mail.
+ * Noch offen (null): Rechtsform, Erreichbarkeit; im Impressum außerdem USt-IdNr., berufsrechtliche Angaben und
+ * Verantwortlicher nach § 18 Abs. 2 MStV (siehe README → „Offene Punkte“).
+ * Leere Felder (null) werden auf der Website nicht angezeigt bzw. im Impressum als offen markiert.
  */
 export const company = {
-  name: 'Gutachterbüro Dekic',
-  legalName: null as string | null, // z. B. Rechtsform/Inhaber – vom Inhaber zu liefern
+  name: 'ND KFZ Gutachterbüro',
+  owner: 'Nikola Dekic',
+  /** Berufsqualifikation des Inhabers – vom Auftraggeber bestätigt (2026-11-15). */
+  qualification: 'Kfz-Meister',
+  legalName: null as string | null, // Rechtsform – vom Inhaber zu bestätigen
   phoneDisplay: '0157 5362 8154',
   phoneHref: 'tel:+4915753628154',
-  email: null as string | null,
-  street: null as string | null,
-  city: null as string | null,
+  /** Einzige geschäftliche E-Mail-Adresse – überall über diese Konstante verwenden. */
+  email: 'info@nd-kfz-gutachten.de' as string | null,
+  street: 'Heikendorfer Weg 48' as string | null,
+  city: '24149 Kiel' as string | null,
   openingHours: null as string | null,
   /** true erst setzen, wenn alle obigen Angaben vom Inhaber bestätigt sind. */
   verified: false,

@@ -8,6 +8,7 @@ import './Header.css'
 const services = [
   { to: '/unfallgutachten', label: 'Unfallgutachten', text: 'Nach unverschuldetem Unfall' },
   { to: '/schadengutachten', label: 'Schadengutachten', text: 'Kasko-, Hagel-, Park- & Wildschäden' },
+  { to: '/wertgutachten', label: 'Wertgutachten', text: 'Kauf, Verkauf & Versicherung' },
 ]
 
 const mainLinks = [
@@ -70,7 +71,7 @@ export function Header() {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="site-header__inner container">
         <Link to="/" className="site-header__brand">
-          <Logo />
+          <Logo className="site-header__logo" />
           <span className="sr-only"> – zur Startseite</span>
         </Link>
 
@@ -133,7 +134,7 @@ export function Header() {
         {/* Jeder Link-Klick schließt – auch wenn er zur aktuellen Seite führt */}
         <div className="mobile-menu__panel" onClick={(e) => (e.target as Element).closest('a') && dialogRef.current?.close()}>
           <div className="mobile-menu__top">
-            <Logo />
+            <Logo className="mobile-menu__logo" />
             <button
               type="button"
               className="site-header__burger"
