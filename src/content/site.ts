@@ -2,13 +2,15 @@
  * Zentrale Unternehmensangaben.
  * Bestätigt vom Auftraggeber (2026-11-15): Name, Inhaber, Rechtsform, Qualifikation (Kfz-Meister, HWK Flensburg),
  * Anschrift, Telefon, E-Mail.
- * Noch offen (null): USt-IdNr. (wird nachgereicht), Erreichbarkeit; im Impressum außerdem Verantwortlicher nach
- * § 18 Abs. 2 MStV (siehe README → „Offene Punkte“).
+ * Verantwortlicher nach § 18 Abs. 2 MStV: Nikola Dekic.
+ * Noch offen (null): USt-IdNr. (wird nachgereicht), Erreichbarkeit (siehe README → „Offene Punkte“).
  * Leere Felder (null) werden auf der Website nicht angezeigt bzw. im Impressum als offen markiert.
  */
 export const company = {
   name: 'ND KFZ Gutachterbüro',
   owner: 'Nikola Dekic',
+  /** Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV – vom Auftraggeber bestätigt (2026-11-15). */
+  contentResponsible: 'Nikola Dekic',
   /** Berufsqualifikation des Inhabers – vom Auftraggeber bestätigt (2026-11-15). */
   qualification: 'Kfz-Meister',
   /** Staat der Verleihung und zuständige Kammer des Meistertitels. */

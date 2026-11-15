@@ -34,7 +34,7 @@
   border-radius: 6px;
 }
 
-/* Originallogo (1128 × 334): Breite bestimmt die Höhe; ≈ 65–74 px hoch */
+/* Logo (1173 × 334): Breite bestimmt die Höhe; ≈ 63–71 px hoch */
 .site-header__logo {
   width: clamp(200px, 58vw, 220px);
 }
@@ -219,7 +219,7 @@
   }
 }
 
-/* Breite Bildschirme: mehr Platz → Schriftzug „KFZ-SACHVERSTÄNDIGE“ größer */
+/* Breite Bildschirme: mehr Platz → Schriftzug „KFZ-SACHVERSTÄNDIGER“ größer */
 @media (min-width: 1600px) {
   :root {
     --header-h: 100px;

@@ -69,7 +69,11 @@ export function Impressum() {
       </p>
       <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p>
-        <Fill value={null} />
+        {company.contentResponsible}
+        <br />
+        <Fill value={company.street} />
+        <br />
+        <Fill value={company.city} />
       </p>
       <h2>Verbraucherstreitbeilegung</h2>
       <p>

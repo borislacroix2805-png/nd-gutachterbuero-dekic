@@ -117,8 +117,8 @@ HSTS, `X-Frame-Options: DENY`, `nosniff`, Referrer-Policy, Permissions-Policy, C
 
 - **Unternehmensangaben:** Name, Inhaber, Rechtsform (Einzelunternehmen), Anschrift, Telefon, E-Mail
   (info@nd-kfz-gutachten.de) und Meistertitel (Kfz-Meister, Handwerkskammer Flensburg, Deutschland) sind vom
-  Auftraggeber bestätigt (2026-11-15). Noch offen: USt-IdNr. (wird nachgereicht), Verantwortlicher nach
-  § 18 Abs. 2 MStV → `src/content/site.ts` bzw. `src/pages/Legal.tsx`, dann `verified: true`.
+  Auftraggeber bestätigt (2026-11-15), ebenso Nikola Dekic als Verantwortlicher nach § 18 Abs. 2 MStV.
+  Noch offen: USt-IdNr. (wird nachgereicht) → `vatId` in `src/content/site.ts`, dann `verified: true`.
 - **Impressum und Datenschutzerklärung** vervollständigen und rechtlich prüfen lassen.
 - **Aussagen verifizieren:** „Zertifizierte Kfz-Sachverständige“ und „Anerkannt bei Versicherungen“
   (Vorlage) wurden bis zum Nachweis neutral formuliert; ebenso prüfen: „Begutachtung … in unserer

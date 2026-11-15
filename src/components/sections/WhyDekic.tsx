@@ -12,7 +12,7 @@ import './sections.css'
  */
 const whyPoints = [
   'Gutachten vom Kfz-Meister',
-  'Unabhängige Kfz-Sachverständige',
+  'Unabhängiger Kfz-Sachverständiger',
   'Schnelle Terminvergabe',
   'Digitale Schadenaufnahme',
   'Übermittlung an Versicherung & Anwalt',

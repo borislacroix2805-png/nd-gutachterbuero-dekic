@@ -2,7 +2,7 @@ import { useId } from 'react'
 import logoSrc from '../assets/brand/nd-logo.png'
 import './Logo.css'
 
-const LOGO_WIDTH = 1128
+const LOGO_WIDTH = 1173
 const LOGO_HEIGHT = 334
 
 /** ND-Bildmarke, nachgezeichnet aus der Designvorlage (weißes N, türkises D). */
@@ -30,9 +30,9 @@ export function LogoMark({ className = '', light = false }: { className?: string
 }
 
 /**
- * Originallogo „ND KFZ-Sachverständige“ (Quelle: docs/brand/ND_Logo_original.png).
- * Web-Fassung: auf das Motiv zugeschnitten, Hintergrund #06252e freigestellt (transparent) – Motiv unverändert.
- * Seitenverhältnis 1128 × 334; Breite per CSS, Höhe folgt automatisch.
+ * Logo „ND KFZ-Sachverständiger“ (Quelle: docs/brand/ND_Logo_Sachverstaendiger.png, abgeleitet aus
+ * docs/brand/ND_Logo_original.png). Web-Fassung: auf das Motiv zugeschnitten, Hintergrund #06252e freigestellt.
+ * Seitenverhältnis 1173 × 334; Breite per CSS, Höhe folgt automatisch.
  */
 export function Logo({ className = '' }: { className?: string }) {
   return (
@@ -41,7 +41,7 @@ export function Logo({ className = '' }: { className?: string }) {
       src={logoSrc}
       width={LOGO_WIDTH}
       height={LOGO_HEIGHT}
-      alt="ND KFZ-Sachverständige"
+      alt="ND KFZ-Sachverständiger"
       decoding="async"
     />
   )
