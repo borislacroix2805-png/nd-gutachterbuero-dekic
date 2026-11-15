@@ -115,9 +115,10 @@ HSTS, `X-Frame-Options: DENY`, `nosniff`, Referrer-Policy, Permissions-Policy, C
 
 ## Offene Punkte vor der Veröffentlichung
 
-- **Unternehmensangaben:** Name, Inhaber, Anschrift, Telefon und E-Mail (info@nd-kfz-gutachten.de) sind vom
-  Auftraggeber bestätigt (2026-11-15). Noch offen: Rechtsform, ggf. USt-IdNr., berufsrechtliche Angaben,
-  Verantwortlicher nach § 18 Abs. 2 MStV → `src/content/site.ts` bzw. `src/pages/Legal.tsx`, dann `verified: true`.
+- **Unternehmensangaben:** Name, Inhaber, Rechtsform (Einzelunternehmen), Anschrift, Telefon, E-Mail
+  (info@nd-kfz-gutachten.de) und Meistertitel (Kfz-Meister, Handwerkskammer Flensburg, Deutschland) sind vom
+  Auftraggeber bestätigt (2026-11-15). Noch offen: USt-IdNr. (wird nachgereicht), Verantwortlicher nach
+  § 18 Abs. 2 MStV → `src/content/site.ts` bzw. `src/pages/Legal.tsx`, dann `verified: true`.
 - **Impressum und Datenschutzerklärung** vervollständigen und rechtlich prüfen lassen.
 - **Aussagen verifizieren:** „Zertifizierte Kfz-Sachverständige“ und „Anerkannt bei Versicherungen“
   (Vorlage) wurden bis zum Nachweis neutral formuliert; ebenso prüfen: „Begutachtung … in unserer

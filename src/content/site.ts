@@ -1,8 +1,9 @@
 /**
  * Zentrale Unternehmensangaben.
- * Bestätigt vom Auftraggeber (2026-11-15): Name, Inhaber, Qualifikation (Kfz-Meister), Anschrift, Telefon, E-Mail.
- * Noch offen (null): Rechtsform, Erreichbarkeit; im Impressum außerdem USt-IdNr., berufsrechtliche Angaben und
- * Verantwortlicher nach § 18 Abs. 2 MStV (siehe README → „Offene Punkte“).
+ * Bestätigt vom Auftraggeber (2026-11-15): Name, Inhaber, Rechtsform, Qualifikation (Kfz-Meister, HWK Flensburg),
+ * Anschrift, Telefon, E-Mail.
+ * Noch offen (null): USt-IdNr. (wird nachgereicht), Erreichbarkeit; im Impressum außerdem Verantwortlicher nach
+ * § 18 Abs. 2 MStV (siehe README → „Offene Punkte“).
  * Leere Felder (null) werden auf der Website nicht angezeigt bzw. im Impressum als offen markiert.
  */
 export const company = {
@@ -10,7 +11,12 @@ export const company = {
   owner: 'Nikola Dekic',
   /** Berufsqualifikation des Inhabers – vom Auftraggeber bestätigt (2026-11-15). */
   qualification: 'Kfz-Meister',
-  legalName: null as string | null, // Rechtsform – vom Inhaber zu bestätigen
+  /** Staat der Verleihung und zuständige Kammer des Meistertitels. */
+  qualificationCountry: 'Deutschland',
+  chamber: 'Handwerkskammer Flensburg',
+  legalName: 'Einzelunternehmen' as string | null, // Rechtsform
+  /** USt-IdNr. – wird vom Inhaber nachgereicht. */
+  vatId: null as string | null,
   phoneDisplay: '0157 5362 8154',
   phoneHref: 'tel:+4915753628154',
   /** Einzige geschäftliche E-Mail-Adresse – überall über diese Konstante verwenden. */

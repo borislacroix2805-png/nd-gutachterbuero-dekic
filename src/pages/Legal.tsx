@@ -54,13 +54,18 @@ export function Impressum() {
       </p>
       <h2>Umsatzsteuer-ID</h2>
       <p>
-        Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG, sofern vorhanden: <Fill value={null} />
+        Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: <Fill value={company.vatId} />
       </p>
       <h2>Berufsbezeichnung und berufsrechtliche Angaben</h2>
       <p>
         Berufsbezeichnung: {company.qualification}
         <br />
-        Staat der Verleihung, zuständige Handwerkskammer und genaue Bezeichnung des Meistertitels: <Fill value={null} />
+        Verliehen in: {company.qualificationCountry}
+        <br />
+        Zuständige Kammer: {company.chamber}
+        <br />
+        Berufsrechtliche Regelung: Handwerksordnung (HwO), abrufbar unter{' '}
+        <a href="https://www.gesetze-im-internet.de/hwo/">www.gesetze-im-internet.de/hwo</a>
       </p>
       <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p>
