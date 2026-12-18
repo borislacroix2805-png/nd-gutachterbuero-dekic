@@ -1,29 +1,30 @@
-import { Camera, Clock, FileCheck, Images, Phone, Timer } from 'lucide-react'
+import { Banknote, CalendarCheck, Camera, Clock, Phone, ShieldCheck } from 'lucide-react'
 import { PageHero } from '../components/PageHero'
 import { Steps } from '../components/sections/Steps'
 import { DamageReportForm } from '../features/damage-report/DamageReportForm'
 import { company, damageReportEnabled, damageReportPortalUrl } from '../content/site'
 
+/** Was der Kunde davon hat, seine Angaben direkt selbst einzutragen. */
 const portalBenefits = [
   {
-    icon: Timer,
-    title: 'Schneller zum Termin',
-    text: 'Alle Angaben liegen uns sofort vor. Rückfragen und Telefon-Pingpong entfallen – wir melden uns direkt mit einem Terminvorschlag.',
+    icon: Banknote,
+    title: 'Schneller zu Ihrem Geld',
+    text: 'Je früher alle Angaben vorliegen, desto früher steht das Gutachten – und desto früher kann die Versicherung zahlen.',
   },
   {
-    icon: Images,
-    title: 'Fotos von Anfang an dabei',
-    text: 'Anhand Ihrer Bilder verschaffen wir uns schon vor der Besichtigung einen ersten Überblick und wissen, was zu tun ist.',
+    icon: CalendarCheck,
+    title: 'Termin ohne Rückfragen',
+    text: 'Wir sehen Schaden und Fahrzeug vorab und melden uns direkt mit einem passenden Terminvorschlag.',
   },
   {
-    icon: FileCheck,
-    title: 'Vollständig und ohne Übertragungsfehler',
-    text: 'Ihre Angaben landen genau so bei uns, wie Sie sie eingetragen haben – nichts wird mündlich weitergegeben oder abgeschrieben.',
+    icon: ShieldCheck,
+    title: 'Nichts geht verloren',
+    text: 'Ihre Fotos halten den Schaden sofort fest. Ihre Angaben kommen genau so bei uns an, wie Sie sie eintragen.',
   },
   {
     icon: Clock,
-    title: 'Rund um die Uhr',
-    text: 'Melden Sie Ihren Schaden, wann es Ihnen passt – auch abends oder am Wochenende, bequem vom Smartphone.',
+    title: 'Wann und wo Sie wollen',
+    text: 'Rund um die Uhr vom Smartphone – ohne Warteschleife, auch abends oder am Wochenende.',
   },
 ]
 
@@ -40,10 +41,29 @@ export default function SchadenMelden() {
         lead={
           damageReportEnabled
             ? 'Fotos und Angaben hochladen – wir melden uns schnellstmöglich mit dem nächsten Schritt.'
-            : 'Online über unser Gutachterportal oder telefonisch – wir melden uns schnellstmöglich und vereinbaren einen Termin zur Besichtigung.'
+            : 'Tragen Sie Ihren Schaden in wenigen Minuten selbst ein – mit Fotos, direkt vom Smartphone. Wir melden uns schnellstmöglich.'
+        }
+        aside={
+          <div className="hero-benefits">
+            <h2 className="hero-benefits__title">Ihr Vorteil, wenn Sie direkt selbst eintragen</h2>
+            <ul>
+              {portalBenefits.map(({ icon: Icon, title, text }) => (
+                <li key={title}>
+                  <Icon aria-hidden="true" />
+                  <div>
+                    <strong>{title}</strong>
+                    <span>{text}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
         }
       >
-        <a className="btn btn--primary" href={company.phoneHref}>
+        <a className="btn btn--primary" href={damageReportPortalUrl} target="_blank" rel="noopener noreferrer">
+          <Camera aria-hidden="true" /> Schaden online melden
+        </a>
+        <a className="btn btn--ghost" href={company.phoneHref}>
           <Phone aria-hidden="true" /> {company.phoneDisplay}
         </a>
       </PageHero>
@@ -90,33 +110,6 @@ export default function SchadenMelden() {
               <Phone aria-hidden="true" /> {company.phoneDisplay}
             </a>
           </aside>
-        </div>
-      </section>
-      <section className="section section--petrol" aria-labelledby="portal-benefits-title">
-        <div className="container">
-          <p className="eyebrow">Online-Schadenmeldung</p>
-          <h2 id="portal-benefits-title" className="h2 portal-benefits__title">
-            Ihre Vorteile, wenn Sie <span className="accent">selbst eintragen.</span>
-          </h2>
-          <ul className="portal-benefits">
-            {portalBenefits.map(({ icon: Icon, title, text }) => (
-              <li key={title}>
-                <Icon aria-hidden="true" />
-                <div>
-                  <strong>{title}</strong>
-                  <span>{text}</span>
-                </div>
-              </li>
-            ))}
-          </ul>
-          <a
-            className="btn btn--primary portal-benefits__cta"
-            href={damageReportPortalUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Camera aria-hidden="true" /> Schaden online melden
-          </a>
         </div>
       </section>
       <Steps />

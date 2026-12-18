@@ -169,53 +169,50 @@ a.contact-card:hover {
   font-weight: 600;
 }
 
-/* ── Vorteile der Online-Schadenmeldung ─────────────────────────────────── */
-.portal-benefits__title {
-  margin-top: 18px;
+/* ── Vorteile der Online-Schadenmeldung (Seitenkopf „Schaden melden“) ──── */
+.hero-benefits {
+  padding: clamp(20px, 2.4vw, 28px);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line-on-dark);
+  background: linear-gradient(145deg, rgb(139 244 247 / 0.08), rgb(0 20 26 / 0.35));
 }
 
-.portal-benefits {
+.hero-benefits__title {
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.hero-benefits ul {
   display: grid;
   gap: 16px;
-  margin: 36px 0 0;
+  margin: 18px 0 0;
   padding: 0;
   list-style: none;
 }
 
-.portal-benefits li {
+.hero-benefits li {
   display: flex;
-  gap: 18px;
-  padding: 22px;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--line-on-dark);
-  background: linear-gradient(145deg, rgb(139 244 247 / 0.07), rgb(0 20 26 / 0.3));
+  gap: 14px;
 }
 
-.portal-benefits svg {
+.hero-benefits svg {
   flex: none;
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
+  margin-top: 1px;
   color: var(--turq-300);
   stroke-width: 1.6;
 }
 
-.portal-benefits strong {
+.hero-benefits strong {
   display: block;
-  font-size: 1.0625rem;
+  font-size: 1rem;
 }
 
-.portal-benefits span {
+.hero-benefits span {
   display: block;
-  margin-top: 6px;
+  margin-top: 3px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
   color: var(--muted-on-dark);
-}
-
-.portal-benefits__cta {
-  margin-top: 32px;
-}
-
-@media (min-width: 720px) {
-  .portal-benefits {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }

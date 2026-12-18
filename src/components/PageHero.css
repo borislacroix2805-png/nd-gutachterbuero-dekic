@@ -52,6 +52,33 @@
   margin-top: 32px;
 }
 
+/* Zweispaltige Variante: Text + Aktion links, Zusatzinhalt rechts */
+.page-hero--split {
+  padding-top: calc(var(--header-h) + clamp(28px, 4vw, 56px));
+  padding-bottom: clamp(40px, 5vw, 72px);
+}
+
+.page-hero--split .page-hero__inner {
+  display: grid;
+  gap: 36px;
+  align-items: center;
+}
+
+.page-hero--split .page-hero__title {
+  font-size: clamp(2.125rem, 4.6vw, 3.5rem);
+}
+
+.page-hero--split .page-hero__actions {
+  margin-top: 26px;
+}
+
+@media (min-width: 960px) {
+  .page-hero--split .page-hero__inner {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(40px, 5vw, 80px);
+  }
+}
+
 /* ── Inhaltsraster für Unterseiten ──────────────────────────────────────── */
 .content-grid {
   display: grid;
