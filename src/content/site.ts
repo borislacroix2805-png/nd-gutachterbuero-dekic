@@ -41,4 +41,8 @@ export const serviceArea = {
  * Feature-Flag: Die Online-Schadenmeldung nimmt erst echte Daten entgegen, wenn
  * Backend, Datenschutz und Sicherheit umgesetzt sind (VITE_DAMAGE_REPORT_ENABLED=true).
  */
+/** Online-Schadenmeldung über das externe Gutachterportal (gutachterportal.net). */
+export const damageReportPortalUrl =
+  'https://gutachterportal.net/K.htm?VSuh4JBz5wwz3cr38OGhpjfK1SH4O%2BgOkOys0wULkJrpLlomUnPAmTZikcgin0nsy7Y79M%2Ftt4toQJrgna7pdfVOrGiUcl%2BzceIA20WBh9Y%3D'
+
 export const damageReportEnabled = import.meta.env.VITE_DAMAGE_REPORT_ENABLED === 'true'

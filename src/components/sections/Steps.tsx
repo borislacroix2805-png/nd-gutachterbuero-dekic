@@ -7,7 +7,7 @@ const steps = [
     icon: Camera,
     title: 'Schaden erfassen',
     // Solange die Online-Übermittlung nicht freigeschaltet ist, keinen Foto-Upload versprechen.
-    text: damageReportEnabled ? 'Fotos hochladen oder online melden.' : 'Telefonisch melden, Fotos bereithalten.',
+    text: damageReportEnabled ? 'Fotos hochladen oder online melden.' : 'Online melden oder anrufen.',
   },
   { icon: Car, title: 'Begutachtung', text: 'Vor Ort oder in unserer Werkstatt.' },
   { icon: FileText, title: 'Gutachten erhalten', text: 'Rechtssicher, digital und direkt an Sie.' },

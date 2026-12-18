@@ -168,3 +168,54 @@ a.contact-card:hover {
   color: #6b4b00;
   font-weight: 600;
 }
+
+/* ── Vorteile der Online-Schadenmeldung ─────────────────────────────────── */
+.portal-benefits__title {
+  margin-top: 18px;
+}
+
+.portal-benefits {
+  display: grid;
+  gap: 16px;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portal-benefits li {
+  display: flex;
+  gap: 18px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line-on-dark);
+  background: linear-gradient(145deg, rgb(139 244 247 / 0.07), rgb(0 20 26 / 0.3));
+}
+
+.portal-benefits svg {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  color: var(--turq-300);
+  stroke-width: 1.6;
+}
+
+.portal-benefits strong {
+  display: block;
+  font-size: 1.0625rem;
+}
+
+.portal-benefits span {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted-on-dark);
+}
+
+.portal-benefits__cta {
+  margin-top: 32px;
+}
+
+@media (min-width: 720px) {
+  .portal-benefits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

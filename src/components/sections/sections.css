@@ -327,6 +327,11 @@
   max-width: 56ch;
 }
 
+.report__notice a {
+  color: var(--turq-300);
+  text-underline-offset: 3px;
+}
+
 .report__checklist {
   display: grid;
   gap: 16px;

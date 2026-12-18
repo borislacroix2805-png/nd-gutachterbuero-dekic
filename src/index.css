@@ -348,6 +348,10 @@ textarea {
   font-size: 0.9375rem;
 }
 
+.notice > p {
+  margin: 0 0 14px;
+}
+
 .notice--dark {
   border-color: rgb(139 244 247 / 0.3);
   background: rgb(139 244 247 / 0.06);

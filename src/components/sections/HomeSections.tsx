@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight, BadgeEuro, Camera, CarFront, FileSearch, Images, Phone, ScanLine, ShieldAlert } from 'lucide-react'
-import { company, damageReportEnabled, serviceArea } from '../../content/site'
+import { company, damageReportPortalUrl, serviceArea } from '../../content/site'
 import './sections.css'
 
 /* ── Digitale Schadenmeldung ─────────────────────────────────────────────── */
@@ -19,19 +19,17 @@ export function DamageReportTeaser() {
             mit dem passenden nächsten Schritt: Termin vor Ort, Begutachtung bei uns oder Kurzeinschätzung.
           </p>
           <div className="report__actions">
-            <Link className="btn btn--primary" to="/schaden-melden">
-              <Camera aria-hidden="true" /> Schaden melden <ArrowRight aria-hidden="true" />
-            </Link>
+            <a className="btn btn--primary" href={damageReportPortalUrl} target="_blank" rel="noopener noreferrer">
+              <Camera aria-hidden="true" /> Schaden online melden <ArrowRight aria-hidden="true" />
+            </a>
             <a className="btn btn--ghost" href={company.phoneHref}>
               <Phone aria-hidden="true" /> {company.phoneDisplay}
             </a>
           </div>
-          {!damageReportEnabled && (
-            <p className="notice notice--dark report__notice">
-              Die Online-Übermittlung von Fotos wird derzeit eingerichtet. Bis dahin nehmen wir Ihre Schadenmeldung
-              gerne telefonisch auf.
-            </p>
-          )}
+          <p className="notice notice--dark report__notice">
+            Angaben und Fotos übermitteln Sie direkt über unser Gutachterportal – oder Sie rufen uns an.{' '}
+            <Link to="/schaden-melden">Vorteile der Online-Meldung</Link>
+          </p>
         </div>
         <ul className="report__checklist" aria-label="Das hilft bei der Schadenmeldung">
           <li>
