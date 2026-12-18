@@ -1,32 +1,9 @@
-import { Banknote, CalendarCheck, Camera, Clock, Phone, ShieldCheck } from 'lucide-react'
+import { Camera, Phone } from 'lucide-react'
 import { PageHero } from '../components/PageHero'
 import { Steps } from '../components/sections/Steps'
 import { DamageReportForm } from '../features/damage-report/DamageReportForm'
+import { portalBenefits } from '../features/damage-report/portalBenefits'
 import { company, damageReportEnabled, damageReportPortalUrl } from '../content/site'
-
-/** Was der Kunde davon hat, seine Angaben direkt selbst einzutragen. */
-const portalBenefits = [
-  {
-    icon: Banknote,
-    title: 'Schneller zu Ihrem Geld',
-    text: 'Je früher alle Angaben vorliegen, desto früher steht das Gutachten – und desto früher kann die Versicherung zahlen.',
-  },
-  {
-    icon: CalendarCheck,
-    title: 'Termin ohne Rückfragen',
-    text: 'Wir sehen Schaden und Fahrzeug vorab und melden uns direkt mit einem passenden Terminvorschlag.',
-  },
-  {
-    icon: ShieldCheck,
-    title: 'Nichts geht verloren',
-    text: 'Ihre Fotos halten den Schaden sofort fest. Ihre Angaben kommen genau so bei uns an, wie Sie sie eintragen.',
-  },
-  {
-    icon: Clock,
-    title: 'Wann und wo Sie wollen',
-    text: 'Rund um die Uhr vom Smartphone – ohne Warteschleife, auch abends oder am Wochenende.',
-  },
-]
 
 export default function SchadenMelden() {
   return (

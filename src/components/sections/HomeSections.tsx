@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, BadgeEuro, Camera, CarFront, FileSearch, Images, Phone, ScanLine, ShieldAlert } from 'lucide-react'
+import { ArrowRight, BadgeEuro, Camera, CarFront, Phone, ScanLine } from 'lucide-react'
 import { company, damageReportPortalUrl, serviceArea } from '../../content/site'
+import { portalBenefits } from '../../features/damage-report/portalBenefits'
 import './sections.css'
 
 /* ── Digitale Schadenmeldung ─────────────────────────────────────────────── */
@@ -27,33 +28,24 @@ export function DamageReportTeaser() {
             </a>
           </div>
           <p className="notice notice--dark report__notice">
-            Angaben und Fotos übermitteln Sie direkt über unser Gutachterportal – oder Sie rufen uns an.{' '}
-            <Link to="/schaden-melden">Vorteile der Online-Meldung</Link>
+            Am besten bereithalten: Fotos des Schadens, Fahrzeugschein und Angaben zum Unfall.{' '}
+            <Link to="/schaden-melden">Mehr zur Schadenmeldung</Link>
           </p>
         </div>
-        <ul className="report__checklist" aria-label="Das hilft bei der Schadenmeldung">
-          <li>
-            <Images aria-hidden="true" />
-            <div>
-              <strong>Fotos des Schadens</strong>
-              <span>Nah und aus mehreren Blickwinkeln, dazu eine Gesamtansicht mit Kennzeichen.</span>
-            </div>
-          </li>
-          <li>
-            <FileSearch aria-hidden="true" />
-            <div>
-              <strong>Fahrzeugschein</strong>
-              <span>Zulassungsbescheinigung Teil I – für Fahrzeugdaten und Ausstattung.</span>
-            </div>
-          </li>
-          <li>
-            <ShieldAlert aria-hidden="true" />
-            <div>
-              <strong>Angaben zum Unfall</strong>
-              <span>Datum, Ort, Hergang und – falls vorhanden – Daten und Versicherung des Unfallgegners.</span>
-            </div>
-          </li>
-        </ul>
+        <div>
+          <h3 className="report__benefits-title">Ihr Vorteil, wenn Sie direkt selbst eintragen</h3>
+          <ul className="report__checklist">
+            {portalBenefits.map(({ icon: Icon, title, text }) => (
+              <li key={title}>
+                <Icon aria-hidden="true" />
+                <div>
+                  <strong>{title}</strong>
+                  <span>{text}</span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   )
