@@ -1,11 +1,11 @@
-import { Banknote, CalendarCheck, Clock, ShieldCheck } from 'lucide-react'
+import { CalendarCheck, Clock, FileCheck, ShieldCheck } from 'lucide-react'
 
 /** Was der Kunde davon hat, seine Angaben direkt selbst einzutragen. */
 export const portalBenefits = [
   {
-    icon: Banknote,
-    title: 'Schneller zu Ihrem Geld',
-    text: 'Je früher alle Angaben vorliegen, desto früher steht das Gutachten – und desto früher kann die Versicherung zahlen.',
+    icon: FileCheck,
+    title: 'Schneller zum fertigen Gutachten',
+    text: 'Je früher alle Angaben vorliegen, desto früher steht Ihr Gutachten – die Grundlage für Reparatur, Regulierung und Ihre weiteren Ansprüche.',
   },
   {
     icon: CalendarCheck,
